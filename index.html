@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1 id="senha"></h1>
+<script>
+function gerar() {
+  const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%";
+  let s = "";
+  for (let i = 0; i < 16; i++) s += chars[Math.floor(Math.random()*chars.length)];
+  document.getElementById("senha").textContent = s;
+}
+gerar();
+setInterval(gerar, 30000); // a cada 30 segundos
+</script>
+</body>
+</html>
